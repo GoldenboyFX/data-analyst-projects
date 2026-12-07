@@ -1,49 +1,28 @@
-# Hospital Patients Records Analysis
+# Data Analyst Projects
 
-**Project Overview**  
-End-to-end exploratory data analysis on Maven Analytics Hospital Patients dataset using Python (Pandas). Focused on admissions, readmissions, costs, procedures, and key business insights.
+A portfolio of Eghosa Okunbor’s independent data analysis work. This repository keeps personal projects distinct from AI-agent analyses.
 
-### Key Insights
+## Projects
 
-**Patient Volume & Trends**
-- Total Inpatient Stays: **1,135**
-- Average Length of Stay: **1.5 days**
-- Yearly unique patients admitted ranged from **20 to 48**
+### Bank Customer Churn (personal project)
+- Location: [Bank dataset](./Bank%20dataset/)
+- Analysis: customer churn exploration and segmentation.
+- This remains in the personal portfolio repository; it has not been moved into the AI-agent repository.
 
-**Readmissions**
-- 30-day Readmission Rate: **52.95%** (601 events involving 41 unique patients)
-- This is relatively high and highlights potential issues in discharge planning or follow-up care.
+### Hospital Patients Records Analysis
+- Notebook: [Hospital_DF_WORK.ipynb](./Hospital_DF_WORK.ipynb)
+- Focus: admissions, readmissions, encounter costs, procedures, and payer coverage using Python and Pandas.
+- Highlights: 1,135 inpatient stays, 1.5-day average stay, 52.95% 30-day readmission rate, and 51.28% payer coverage.
+- Visuals: [images folder](./images/)
 
-**Cost & Insurance**
-- Average Cost per Encounter: **$3,639.68**
-- Insurance/Payer Coverage Rate: **51.28%**
+### Climate data analysis
+- Location: [CLIMATE DATASET](./CLIMATE%20DATASET/)
+- Existing analysis files are retained in their current folder.
 
+## Tools
 
-- **48.72%** of encounters had zero payer coverage
+Python, Pandas, Jupyter Notebook, SQL, and Excel (as used by individual projects).
 
-**Procedures**
-- Most expensive procedure on average: **Admit to ICU** (\~$206,260)
-- Other high-cost procedures include Coronary Artery Bypass Grafting and Lumpectomy.
+## Repository notes
 
-### Visualizations
-
-![Quarterly Admissions](images/Number%20Of%20unique%20patients.png)
-![Procedure Costs](images/procedure%20dashboard.png)
-
-### Technologies Used
-- Python, Pandas, Matplotlib
-- Jupyter Notebook
-
-### Files
-- [Jupyter Notebook](https://github.com/GoldenboyFX/Pandas-Worksheet/blob/main/Hospital_DF_WORK-checkpoint.ipynb)
-- [Hospital_Project_Analysis.xlsx](https://github.com/user-attachments/files/27759672/Hospital_Project_Analysis.xlsx)
-- Images in root folder
-
-**Status**: First major portfolio project (May 2026)
-
-
-
-
-
-
-
+Project files and source datasets remain in their existing folders to preserve their history and references. See each project folder for its files and context.
